@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ConstruLife</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+  }
+}
+</script>
+    <script type="module" src="main.js"></script>
+  </head>
+  <body class="bg-[#f5f5f5]">
+    <header class="bg-gradient-to-r from-gray-800 to-gray-900 text-white p-6 shadow-lg">
+      <div class="container mx-auto flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <div class="bg-sky-700 text-white rounded-full w-10 h-10 flex items-center justify-center font-bold text-lg">C</div>
+          <h1 class="text-2xl font-bold">
+            <span class="text-sky-400">Constru</span>
+            <span class="text-yellow-400">Life</span>
+          </h1>
+        </div>
+        <nav>
+          <ul class="flex space-x-6">
+            <li><a href="index.html" class="font-bold text-sky-400 bg-gray-700 px-3 py-2 rounded">Principal</a></li>
+            <li><a href="about.html" class="hover:text-sky-400 transition-colors duration-300 px-3 py-2 rounded hover:bg-gray-700">Sobre Nosotros</a></li>
+            <li><a href="services.html" class="hover:text-sky-400 transition-colors duration-300 px-3 py-2 rounded hover:bg-gray-700">Servicios</a></li>
+            <li><a href="contact.html" class="hover:text-sky-400 transition-colors duration-300 px-3 py-2 rounded hover:bg-gray-700">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main
+      class="container ml-16 mr-0 my-8 flex flex-row items-center"
+      id="main"
+    >
+      <section class="p-8">
+        <h1 class="text-4xl font-bold mb-4">
+          Bienvenido a
+          <span class="text-sky-700">Constru</span>
+          <span class="text-yellow-500">Life</span>
+        </h1>
+        <p class="mb-4">Tu socio confiable en construcción y renovación.</p>
+        <p>
+          En ConstruLife, nos especializamos en ofrecer servicios de
+          construcción y renovación de alta calidad. Nuestro equipo de expertos
+          está dedicado a transformar tus ideas en realidad, asegurando que cada
+          proyecto se complete a tiempo y dentro del presupuesto.
+        </p>
+
+        <a href="#contact"
+          ><button
+            class="mt-4 ml-32 bg-yellow-300 hover:cursor-pointer hover:bg-yellow-400 hover:text-white duration-500 rounded-md w-36 h-8"
+          >
+            Contactanos!
+          </button></a
+        >
+      </section>
+
+      <section class="w-[175%] pr-0 mr-0">
+        <img
+          src="https://plus.unsplash.com/premium_photo-1681989486976-9ec9d2eac57a?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y29uc3RydWN0aW9ufGVufDB8fDB8fHww"
+          alt="Construcción"
+          lass="w-32 h-auto mb-4"
+        />
+      </section>
+    </main>
+  <section>
+    <h2 class="text-3xl font-extrabold text-sky-700 text-center mb-2 drop-shadow">Nuestros Servicios</h2>
+    <div
+      class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 p-4"
+    >
+      <div class="bg-white/90 p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-2xl transition-all duration-300">
+      <h3 class="text-xl font-bold mb-3 text-sky-700">Construcción Residencial</h3>
+      <p class="text-gray-700">Desde casas personalizadas hasta renovaciones, hacemos realidad tu hogar soñado.</p>
+      </div>
+      <div class="bg-white/90 p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-2xl transition-all duration-300">
+      <h3 class="text-xl font-bold mb-3 text-sky-700">Construcción Comercial</h3>
+      <p class="text-gray-700">Proyectos comerciales que combinan funcionalidad y estética para impulsar tu negocio.</p>
+      </div>
+      <div class="bg-white/90 p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-2xl transition-all duration-300">
+      <h3 class="text-xl font-bold mb-3 text-sky-700">Renovaciones y Remodelaciones</h3>
+      <p class="text-gray-700">Transformamos espacios existentes en lugares modernos y funcionales.</p>
+      </div>
+    </div>
+    </section>
+  <section>
+    <h2 class="text-3xl font-extrabold text-sky-700 text-center mb-2 drop-shadow">Logros</h2>
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 p-4">
+      <div class="bg-white/90 p-8 rounded-2xl shadow-lg border border-gray-200 text-center hover:shadow-2xl transition-all duration-300">
+        <h3 class="text-xl font-bold mb-2 text-sky-700">Proyectos Completados</h3>
+        <p class="text-4xl font-extrabold text-sky-700">150+</p>
+      </div>
+      <div class="bg-white/90 p-8 rounded-2xl shadow-lg border border-gray-200 text-center hover:shadow-2xl transition-all duration-300">
+        <h3 class="text-xl font-bold mb-2 text-sky-700">Clientes Satisfechos</h3>
+        <p class="text-4xl font-extrabold text-sky-700">120+</p>
+      </div>
+      <div class="bg-white/90 p-8 rounded-2xl shadow-lg border border-gray-200 text-center hover:shadow-2xl transition-all duration-300">
+        <h3 class="text-xl font-bold mb-2 text-sky-700">Años de Experiencia</h3>
+        <p class="text-4xl font-extrabold text-sky-700">10+</p>
+      </div>
+    </div>
+    </section>
+    <section>
+  <h2 class="text-3xl font-extrabold text-sky-700 text-center mb-2 drop-shadow">Explora tu modelo de vivienda</h2>
+  <p class="text-lg text-gray-700 text-center mb-6">Selecciona el rango de precio y visualiza la casa sugerida en 3D.</p>
+      <div class="container mx-auto p-4">
+  <div class="bg-white/90 p-6 rounded-2xl shadow-lg border border-gray-200 mb-4 max-w-xs mx-auto flex flex-col items-center">
+          <label for="price" class="block mb-2 font-medium">Precio:</label>
+          <input type="range" id="price" min="0" max="2" value="1" class="w-full mb-2">
+          <div class="flex justify-between text-xs w-full mb-4">
+            <span>Pobre</span>
+            <span>Medio</span>
+            <span>Rico</span>
+          </div>
+          <button id="generateHouse" class="bg-sky-700 hover:bg-sky-800 text-white px-4 py-2 rounded w-full mt-2">
+            Ver Modelo 3D
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal para la vista previa 3D -->
+      <div id="modal3D" class="fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center z-50 hidden">
+        <div class="bg-white/95 rounded-2xl shadow-2xl p-8 relative flex flex-col items-center border border-gray-200 max-w-2xl w-full">
+          <button id="closeModal3D" class="absolute top-2 right-2 text-gray-500 hover:text-red-500 text-2xl">&times;</button>
+          <h3 class="text-2xl font-bold mb-4 text-sky-700">Vista previa 3D de la casa</h3>
+          <div id="housePreview" class="h-[320px] w-[480px] bg-gray-100 rounded-xl shadow-inner border border-gray-300 flex items-center justify-center"></div>
+        </div>
+      </div>
+    </section>
+    <section class="container mx-auto my-8 p-6 bg-white/90 rounded-2xl  mb-20 shadow-lg max-w-3xl">
+      <h2 class="text-3xl font-extrabold text-sky-700 text-center mb-2 drop-shadow">Nuestro Equipo</h2>
+      <div class="flex flex-col md:flex-row gap-8 items-center justify-center">
+        <div class="bg-white/95 p-6 rounded-xl shadow border border-gray-200 flex-1 text-center">
+          <img src="https://avatars.githubusercontent.com/u/78098509?v=4" alt="Hendrick Herrera" class="rounded-full w-24 h-24 mx-auto mb-2 border-4 border-sky-700" />
+          <h3 class="text-xl font-bold text-sky-700">Hendrick Herrera</h3>
+          <p class="text-gray-700">Desarrollador Web</p>
+        </div>
+        <div class="bg-white/95 p-6 rounded-xl shadow border border-gray-200 flex-1 text-center">
+          <img src="https://avatars.githubusercontent.com/u/185565198?v=4" alt="Onielkis Espinosa" class="rounded-full w-24 h-24 mx-auto mb-2 border-4 border-yellow-500" />
+          <h3 class="text-xl font-bold text-yellow-600">Onielkis Espinosa</h3>
+          <p class="text-gray-700">Directora Creativa</p>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-gray-800 text-white p-4 text-center mt-auto w-full fixed bottom-0 left-0">
+      Dirección: Bayona, Rogelio Roselle | Contacto: hendrickherrera9@gmail.com | Desarrollador: Hendrick Herrera
+      <br>&copy; 2025 ConstruLife. Todos los derechos reservados.
+    </footer>
+    
+  </body>
+</html>
